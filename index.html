@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qoʻshamiz! — 1-sinf</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section id="start">
+  <div class="mascot">🐻</div>
+  <h1>Qoʻshamiz!</h1>
+  <p class="lead">Ayiqcha bilan qoʻshishni oʻrganamiz. Rasmlarni sanab koʻring.</p>
+
+  <div class="card"><h2>Sonlar</h2>
+    <div class="row" id="lvls">
+      <button class="chip" data-v="10" aria-pressed="true">10 gacha</button>
+      <button class="chip" data-v="20" aria-pressed="false">20 gacha</button>
+    </div>
+  </div>
+
+  <button class="go" id="play">Boshlaymiz!</button>
+</section>
+
+<section id="game" class="hide">
+  <div class="stars" id="stars" aria-label="Yutuqlar"></div>
+  <div class="card q">
+    <div class="pics" id="pics" aria-hidden="true"></div>
+    <div class="expr" id="expr"></div>
+  </div>
+  <div class="msg" id="msg" aria-live="polite">&nbsp;</div>
+  <div class="opts" id="opts"></div>
+</section>
+
+<section id="end" class="hide">
+  <div class="mascot" id="endface">🐻</div>
+  <h1 id="endt">Barakalla!</h1>
+  <div class="card" style="text-align:center">
+    <div class="big" id="final">0</div>
+    <div class="sub">10 tadan toʻgʻri javob</div>
+    <div class="stars end" id="endstars"></div>
+  </div>
+  <button class="go" id="again">Yana oʻynaymiz</button>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
